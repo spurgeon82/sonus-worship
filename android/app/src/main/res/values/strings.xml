@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">lighthouse-worship</string>
+    <string name="title_activity_main">lighthouse-worship</string>
+    <string name="package_name">com.lighthouse.worship</string>
+    <string name="custom_url_scheme">com.lighthouse.worship</string>
+</resources>
