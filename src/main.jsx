@@ -1,13 +1,15 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
-
+import { ThemeProvider, CssBaseline } from "@mui/material";
+import theme from "./theme/theme";
+import "./styles/theme.css";   // <-- ADD THIS LINE
 import App from "./App";
-
-import "bootstrap/dist/css/bootstrap.min.css";
-import "./styles/theme.css";
 
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
-    <App />
+    <ThemeProvider theme={theme}>
+      <CssBaseline />
+      <App />
+    </ThemeProvider>
   </React.StrictMode>
 );
